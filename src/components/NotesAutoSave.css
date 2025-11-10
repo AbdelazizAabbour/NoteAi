@@ -1,0 +1,59 @@
+.note-container {
+  border-radius: 12px;
+  padding: 25px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.note-container h2,h1 {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+.note-container textarea {
+  width: 100%;
+  min-height: 200px;
+  border-radius: 8px;
+  border: 1px solid #dde6ef;
+  padding: 12px;
+  font-size: 14px;
+  resize: vertical;
+  box-sizing: border-box;
+  border: none;
+  
+}
+.note-container textarea:focus {
+  outline: none;
+}
+
+.note-container .info {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.note-container .time {
+  font-size: 13px;
+  color: #ffffff;
+}
+
+.note-container .info p {
+  margin: 0;
+  font-size: 13px;
+  color: #ffffff;
+}
+
+.btn-clear {
+  margin-top: 12px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #c07cff;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+}
